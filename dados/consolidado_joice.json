@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-16T01:23:52.459663Z",
+  "gerado_em_utc": "2026-12-16T16:22:11.671674Z",
   "metas": [
     {
       "mes": "2026-01",
@@ -194,10 +194,10 @@
       {
         "funil": "Funil Joice",
         "ganhas": 585,
-        "perdidas": 6035,
+        "perdidas": 6034,
         "em_aberto": 0,
         "valor_ganho": 950639.0,
-        "valor_perdido": 729371.0,
+        "valor_perdido": 724141.0,
         "taxa_conversao_pct": 8.8
       }
     ],
@@ -209,8 +209,8 @@
       },
       {
         "motivo": "Não tem interesse",
-        "qtd": 990,
-        "valor": 218007.0
+        "qtd": 989,
+        "valor": 212777.0
       },
       {
         "motivo": "Lead Duplicado",
@@ -278,15 +278,15 @@
         "valor": 350.0
       }
     ],
-    "total_leads": 6620,
+    "total_leads": 6619,
     "total_pipelines": 1,
     "resumo": {
-      "total_leads": 6620,
+      "total_leads": 6619,
       "taxa_conversao_pct": 8.8,
       "total_ganho": 585,
-      "total_perdido": 6035,
+      "total_perdido": 6034,
       "valor_ganho": 950639.0,
-      "valor_perdido": 729371.0,
+      "valor_perdido": 724141.0,
       "leads_em_aberto": {
         "quantidade": 0,
         "valor": 0,
@@ -304,17 +304,17 @@
       {
         "funil": "Funil Joice",
         "etapa": "VENDA PERDIDA",
-        "quantidade": 6035,
-        "valor": 729371.0
+        "quantidade": 6034,
+        "valor": 724141.0
       }
     ],
     "por_produto": [
       {
         "produto": "Sem produto informado",
         "ganhas": 575,
-        "perdidas": 5171,
+        "perdidas": 5170,
         "valor_ganho": 935889.0,
-        "valor_perdido": 727731.0,
+        "valor_perdido": 722501.0,
         "taxa_conversao_pct": 10.0
       },
       {
@@ -1041,18 +1041,18 @@
           {
             "funil": "Funil Joice",
             "ganhas": 36,
-            "perdidas": 902,
+            "perdidas": 901,
             "em_aberto": 0,
             "valor_ganho": 99782.0,
-            "valor_perdido": 129366.0,
+            "valor_perdido": 124136.0,
             "taxa_conversao_pct": 3.8
           }
         ],
         "motivos_perda": [
           {
             "motivo": "Não tem interesse",
-            "qtd": 476,
-            "valor": 74770.0
+            "qtd": 475,
+            "valor": 69540.0
           },
           {
             "motivo": "Não responde - antes proposta",
@@ -1110,15 +1110,15 @@
             "valor": 0.0
           }
         ],
-        "total_leads": 938,
+        "total_leads": 937,
         "total_pipelines": 1,
         "resumo": {
-          "total_leads": 938,
+          "total_leads": 937,
           "taxa_conversao_pct": 3.8,
           "total_ganho": 36,
-          "total_perdido": 902,
+          "total_perdido": 901,
           "valor_ganho": 99782.0,
-          "valor_perdido": 129366.0,
+          "valor_perdido": 124136.0,
           "leads_em_aberto": {
             "quantidade": 0,
             "valor": 0,
@@ -1130,8 +1130,8 @@
           {
             "funil": "Funil Joice",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 902,
-            "valor": 129366.0
+            "quantidade": 901,
+            "valor": 124136.0
           },
           {
             "funil": "Funil Joice",
@@ -1144,9 +1144,9 @@
           {
             "produto": "Sem produto informado",
             "ganhas": 36,
-            "perdidas": 895,
+            "perdidas": 894,
             "valor_ganho": 99782.0,
-            "valor_perdido": 129366.0,
+            "valor_perdido": 124136.0,
             "taxa_conversao_pct": 3.9
           },
           {
@@ -1609,7 +1609,7 @@
     "status": "ok",
     "ano_calculo": "2026",
     "meta_individual_mensal": 166666.67,
-    "registros_sem_cnpj_nao_auditados": 3814,
+    "registros_sem_cnpj_nao_auditados": 3816,
     "nota": "Ordens de Servico normalmente nao tem CNPJ do cliente na API do OMIE - essas entram no faturamento total mas ficam de fora da classificacao novo/recorrente (aparecem como 'nao_auditado' nas metas).",
     "casos_tomada_cliente": [
       {
@@ -2003,6 +2003,14 @@
         "vendedor_atual": "Rubs",
         "data_primeira_venda": "03/02/2025",
         "data_mudanca": "11/12/2026"
+      },
+      {
+        "cnpj_cliente": "41.309.970/0001-50",
+        "razao_social_cliente": "RESTAURANTE TUDO DE BAO LTDA",
+        "vendedor_original": "Joice",
+        "vendedor_atual": "Eduardo Santiago",
+        "data_primeira_venda": "23/04/2026",
+        "data_mudanca": "16/12/2026"
       }
     ]
   },
@@ -2479,19 +2487,19 @@
     {
       "mes": "2026-12",
       "meta_canal": 500000.0,
-      "realizado_canal": 144910.56,
-      "atingimento_pct": 29.0,
+      "realizado_canal": 150540.56,
+      "atingimento_pct": 30.1,
       "realizado_novos": 28173.77,
-      "realizado_recorrentes": 85736.79,
+      "realizado_recorrentes": 91366.79,
       "realizado_nao_auditado": 31000.0,
-      "mix_novos_pct": 19.4,
+      "mix_novos_pct": 18.7,
       "meta_novos": 125000.0,
       "meta_recorrentes": 375000.0,
       "atingimento_novos_pct": 22.5,
-      "atingimento_recorrentes_pct": 22.9,
-      "valor_frete": 10033.53,
-      "faturamento_bruto": 154944.09,
-      "pct_frete_sobre_faturamento": 6.5
+      "atingimento_recorrentes_pct": 24.4,
+      "valor_frete": 10686.55,
+      "faturamento_bruto": 161227.11,
+      "pct_frete_sobre_faturamento": 6.6
     }
   ],
   "canal_empresa": [
@@ -2617,24 +2625,24 @@
     },
     {
       "mes": "2026-12",
-      "realizado_online": 144910.56,
-      "realizado_offline": 306647.51,
-      "realizado_total": 451558.07,
+      "realizado_online": 150540.56,
+      "realizado_offline": 322433.51,
+      "realizado_total": 472974.07,
       "por_empresa": {
-        "ecommerce": 167524.71,
-        "centroeste": 279640.95,
+        "ecommerce": 173154.71,
+        "centroeste": 295426.95,
         "canudos": 4392.41
       }
     }
   ],
   "retencao": {
-    "carteira_tamanho": 734,
-    "clientes_avaliados": 344,
+    "carteira_tamanho": 733,
+    "clientes_avaliados": 343,
     "clientes_sem_historico_suficiente": 390,
-    "qtd_clientes_em_risco": 184,
-    "valor_total_em_risco": 1542474.86,
-    "comissao_projetada": 15424.75,
-    "taxa_reativacao_pct": 46.2,
+    "qtd_clientes_em_risco": 183,
+    "valor_total_em_risco": 1532702.91,
+    "comissao_projetada": 15327.03,
+    "taxa_reativacao_pct": 46.3,
     "clientes_a_reativar": [
       {
         "cnpj_cliente": "094.758.407-29",
@@ -3445,18 +3453,6 @@
         "em_risco": true
       },
       {
-        "cnpj_cliente": "41.309.970/0001-50",
-        "razao_social_cliente": "RESTAURANTE TUDO DE BAO LTDA",
-        "vendedor": "Joice",
-        "qtd_compras_historico": 3,
-        "valor_total_historico": 9771.95,
-        "ultima_compra": "09/06/2026",
-        "dias_desde_ultima_compra": 190,
-        "intervalo_medio_dias": 51.0,
-        "score_risco": 3.73,
-        "em_risco": true
-      },
-      {
         "cnpj_cliente": "97.526.318/0001-42",
         "razao_social_cliente": "TOQUE GOURMET COMERCIO DE ALIMENTOS E BEBIDAS LTDA",
         "vendedor": "Joice",
@@ -3599,6 +3595,18 @@
         "intervalo_medio_dias": 14.0,
         "score_risco": 12.57,
         "em_risco": true
+      },
+      {
+        "cnpj_cliente": "15.758.602/0001-80",
+        "razao_social_cliente": "IN PRESS OFICINA ASSESSORIA DE COMUNICACAO LTDA",
+        "vendedor": "Joice",
+        "qtd_compras_historico": 9,
+        "valor_total_historico": 6810.0,
+        "ultima_compra": "12/05/2026",
+        "dias_desde_ultima_compra": 218,
+        "intervalo_medio_dias": 145.2,
+        "score_risco": 1.5,
+        "em_risco": true
       }
     ]
   },
@@ -3660,8 +3668,8 @@
     },
     {
       "mes": "2026-12",
-      "faturamento_canal": 144910.56,
-      "gratificacao": 289.82
+      "faturamento_canal": 150540.56,
+      "gratificacao": 301.08
     }
   ],
   "gratificacao_detalhe": [
@@ -23742,6 +23750,34 @@
       "faturamento_real": 5182.9
     },
     {
+      "mes": "2026-12",
+      "data_emissao": "16/12/2026",
+      "empresa": "ecommerce",
+      "numero_nf": "00012111",
+      "pedido": null,
+      "tipo_documento": "nfe_venda",
+      "vendedor": "Eduardo Santiago",
+      "razao_social_cliente": "VINICIUS DE SOUSA LOPES",
+      "cnpj_cliente": "068.858.601-58",
+      "valor_total_nf": 680.0,
+      "valor_frete": 0.0,
+      "faturamento_real": 680.0
+    },
+    {
+      "mes": "2026-12",
+      "data_emissao": "16/12/2026",
+      "empresa": "ecommerce",
+      "numero_nf": "00012112",
+      "pedido": null,
+      "tipo_documento": "nfe_venda",
+      "vendedor": "Eduardo Santiago",
+      "razao_social_cliente": "RESTAURANTE TUDO DE BAO LTDA",
+      "cnpj_cliente": "41.309.970/0001-50",
+      "valor_total_nf": 5603.02,
+      "valor_frete": 653.02,
+      "faturamento_real": 4950.0
+    },
+    {
       "mes": "2026-03",
       "data_emissao": "17/03/2026",
       "empresa": "ecommerce",
@@ -41257,8 +41293,8 @@
           "nota_fiscal": ""
         }
       ],
-      "planilha_comissao_atualizada_em_utc": "2026-12-16T00:57:30.146711Z",
-      "planilha_frete_atualizada_em_utc": "2026-12-16T00:57:30.147711Z"
+      "planilha_comissao_atualizada_em_utc": "2026-12-16T15:51:59.457030Z",
+      "planilha_frete_atualizada_em_utc": "2026-12-16T15:51:59.458030Z"
     },
     "detalhe": [
       {

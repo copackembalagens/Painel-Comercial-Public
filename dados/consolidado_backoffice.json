@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-16T01:23:52.459663Z",
+  "gerado_em_utc": "2026-12-16T16:22:11.671674Z",
   "metas": [
     {
       "mes": "2026-01",
@@ -191,19 +191,19 @@
     {
       "mes": "2026-12",
       "meta_canal": 500000.0,
-      "realizado_canal": 144910.56,
-      "atingimento_pct": 29.0,
+      "realizado_canal": 150540.56,
+      "atingimento_pct": 30.1,
       "realizado_novos": 28173.77,
-      "realizado_recorrentes": 85736.79,
+      "realizado_recorrentes": 91366.79,
       "realizado_nao_auditado": 31000.0,
-      "mix_novos_pct": 19.4,
+      "mix_novos_pct": 18.7,
       "meta_novos": 125000.0,
       "meta_recorrentes": 375000.0,
       "atingimento_novos_pct": 22.5,
-      "atingimento_recorrentes_pct": 22.9,
-      "valor_frete": 10033.53,
-      "faturamento_bruto": 154944.09,
-      "pct_frete_sobre_faturamento": 6.5
+      "atingimento_recorrentes_pct": 24.4,
+      "valor_frete": 10686.55,
+      "faturamento_bruto": 161227.11,
+      "pct_frete_sobre_faturamento": 6.6
     }
   ],
   "performance_kommo": {
@@ -219,28 +219,28 @@
       },
       {
         "funil": "Funil Eduardo",
-        "ganhas": 986,
-        "perdidas": 6961,
-        "em_aberto": 646,
-        "valor_ganho": 1570623.0,
+        "ganhas": 987,
+        "perdidas": 6962,
+        "em_aberto": 656,
+        "valor_ganho": 1571516.0,
         "valor_perdido": 6941637.0,
         "taxa_conversao_pct": 12.4
       },
       {
         "funil": "Funil Joice",
         "ganhas": 585,
-        "perdidas": 6035,
+        "perdidas": 6034,
         "em_aberto": 0,
         "valor_ganho": 950639.0,
-        "valor_perdido": 729371.0,
+        "valor_perdido": 724141.0,
         "taxa_conversao_pct": 8.8
       },
       {
         "funil": "Funil Rubs",
-        "ganhas": 613,
-        "perdidas": 8251,
-        "em_aberto": 553,
-        "valor_ganho": 810360.0,
+        "ganhas": 614,
+        "perdidas": 8255,
+        "em_aberto": 562,
+        "valor_ganho": 811800.0,
         "valor_perdido": 1294582.0,
         "taxa_conversao_pct": 6.9
       },
@@ -257,8 +257,8 @@
     "motivos_perda": [
       {
         "motivo": "Não tem interesse",
-        "qtd": 12957,
-        "valor": 8331851.0
+        "qtd": 12960,
+        "valor": 8326621.0
       },
       {
         "motivo": "Não responde - antes proposta",
@@ -267,7 +267,7 @@
       },
       {
         "motivo": "Lead Duplicado",
-        "qtd": 2368,
+        "qtd": 2367,
         "valor": 1970.0
       },
       {
@@ -277,7 +277,7 @@
       },
       {
         "motivo": "O produto não é a necessidade",
-        "qtd": 598,
+        "qtd": 600,
         "valor": 6896.0
       },
       {
@@ -336,19 +336,19 @@
         "valor": 2540.0
       }
     ],
-    "total_leads": 24958,
+    "total_leads": 24983,
     "total_pipelines": 5,
     "resumo": {
-      "total_leads": 24958,
+      "total_leads": 24983,
       "taxa_conversao_pct": 9.3,
-      "total_ganho": 2307,
-      "total_perdido": 21326,
-      "valor_ganho": 3579879.0,
-      "valor_perdido": 8981333.0,
+      "total_ganho": 2309,
+      "total_perdido": 21330,
+      "valor_ganho": 3582212.0,
+      "valor_perdido": 8976103.0,
       "leads_em_aberto": {
-        "quantidade": 1325,
-        "valor": 821904.0,
-        "pct_quantidade_sobre_total": 5.3,
+        "quantidade": 1344,
+        "valor": 813544.0,
+        "pct_quantidade_sobre_total": 5.4,
         "pct_valor_sobre_total": 6.1
       }
     },
@@ -363,7 +363,7 @@
         "funil": "Funil Atendimento",
         "etapa": "CLIENTES DIRETORIA",
         "quantidade": 55,
-        "valor": 61180.0
+        "valor": 55000.0
       },
       {
         "funil": "Funil Atendimento",
@@ -380,14 +380,14 @@
       {
         "funil": "Funil Eduardo",
         "etapa": "VENDA PERDIDA",
-        "quantidade": 6961,
+        "quantidade": 6962,
         "valor": 6941637.0
       },
       {
         "funil": "Funil Eduardo",
         "etapa": "VENDA GANHA",
-        "quantidade": 986,
-        "valor": 1570623.0
+        "quantidade": 987,
+        "valor": 1571516.0
       },
       {
         "funil": "Funil Eduardo",
@@ -398,32 +398,26 @@
       {
         "funil": "Funil Eduardo",
         "etapa": "ACOMPANHAMENTO",
-        "quantidade": 10,
-        "valor": 80845.0
+        "quantidade": 13,
+        "valor": 85755.0
       },
       {
         "funil": "Funil Eduardo",
         "etapa": "PROPOSTA ENVIADA",
-        "quantidade": 5,
-        "valor": 7618.0
+        "quantidade": 4,
+        "valor": 4738.0
       },
       {
         "funil": "Funil Eduardo",
         "etapa": "QUALIFICAÇÃO",
-        "quantidade": 283,
+        "quantidade": 300,
         "valor": 3871.0
       },
       {
         "funil": "Funil Eduardo",
         "etapa": "GERAÇÃO DE PEDIDO",
-        "quantidade": 3,
-        "valor": 2380.0
-      },
-      {
-        "funil": "Funil Eduardo",
-        "etapa": "SEM ATENDIMENTO",
-        "quantidade": 8,
-        "valor": 0.0
+        "quantidade": 2,
+        "valor": 1420.0
       },
       {
         "funil": "Funil Joice",
@@ -434,43 +428,43 @@
       {
         "funil": "Funil Joice",
         "etapa": "VENDA PERDIDA",
-        "quantidade": 6035,
-        "valor": 729371.0
+        "quantidade": 6034,
+        "valor": 724141.0
       },
       {
         "funil": "Funil Rubs",
         "etapa": "VENDA PERDIDA",
-        "quantidade": 8251,
+        "quantidade": 8255,
         "valor": 1294582.0
       },
       {
         "funil": "Funil Rubs",
         "etapa": "VENDA GANHA",
-        "quantidade": 613,
-        "valor": 810360.0
+        "quantidade": 614,
+        "valor": 811800.0
       },
       {
         "funil": "Funil Rubs",
         "etapa": "CLIENTES RECORRENTES",
-        "quantidade": 259,
-        "valor": 86773.0
+        "quantidade": 258,
+        "valor": 87033.0
       },
       {
         "funil": "Funil Rubs",
         "etapa": "ACOMPANHAMENTO",
-        "quantidade": 83,
-        "valor": 19971.0
+        "quantidade": 84,
+        "valor": 16591.0
+      },
+      {
+        "funil": "Funil Rubs",
+        "etapa": "GERAÇÃO DE PEDIDO",
+        "quantidade": 1,
+        "valor": 1440.0
       },
       {
         "funil": "Funil Rubs",
         "etapa": "QUALIFICAÇÃO",
-        "quantidade": 207,
-        "valor": 1570.0
-      },
-      {
-        "funil": "Funil Rubs",
-        "etapa": "SEM ATENDIMENTO",
-        "quantidade": 4,
+        "quantidade": 219,
         "valor": 0.0
       },
       {
@@ -513,10 +507,10 @@
     "por_produto": [
       {
         "produto": "Sem produto informado",
-        "ganhas": 2266,
-        "perdidas": 16902,
-        "valor_ganho": 3513350.0,
-        "valor_perdido": 8930494.0,
+        "ganhas": 2268,
+        "perdidas": 16906,
+        "valor_ganho": 3515683.0,
+        "valor_perdido": 8925264.0,
         "taxa_conversao_pct": 11.8
       },
       {
@@ -1491,7 +1485,7 @@
             "funil": "Funil Rubs",
             "ganhas": 64,
             "perdidas": 955,
-            "em_aberto": 34,
+            "em_aberto": 33,
             "valor_ganho": 68060.0,
             "valor_perdido": 113840.0,
             "taxa_conversao_pct": 6.3
@@ -1578,34 +1572,34 @@
             "valor": 0.0
           }
         ],
-        "total_leads": 2911,
+        "total_leads": 2910,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 2911,
+          "total_leads": 2910,
           "taxa_conversao_pct": 6.5,
           "total_ganho": 191,
           "total_perdido": 2637,
           "valor_ganho": 276758.0,
           "valor_perdido": 423714.0,
           "leads_em_aberto": {
-            "quantidade": 83,
-            "valor": 68647.0,
-            "pct_quantidade_sobre_total": 2.9,
-            "pct_valor_sobre_total": 8.9
+            "quantidade": 82,
+            "valor": 61027.0,
+            "pct_quantidade_sobre_total": 2.8,
+            "pct_valor_sobre_total": 8.0
           }
         },
         "por_etapa": [
           {
             "funil": "Funil Atendimento",
-            "etapa": "CLIENTES DIRETORIA",
-            "quantidade": 5,
-            "valor": 7700.0
-          },
-          {
-            "funil": "Funil Atendimento",
             "etapa": "VENDA GANHA",
             "quantidade": 8,
             "valor": 7320.0
+          },
+          {
+            "funil": "Funil Atendimento",
+            "etapa": "CLIENTES DIRETORIA",
+            "quantidade": 5,
+            "valor": 1520.0
           },
           {
             "funil": "Funil Atendimento",
@@ -1658,8 +1652,8 @@
           {
             "funil": "Funil Rubs",
             "etapa": "CLIENTES RECORRENTES",
-            "quantidade": 29,
-            "valor": 11272.0
+            "quantidade": 28,
+            "valor": 9832.0
           },
           {
             "funil": "Funil Rubs",
@@ -2029,10 +2023,10 @@
           {
             "funil": "Funil Joice",
             "ganhas": 36,
-            "perdidas": 902,
+            "perdidas": 901,
             "em_aberto": 0,
             "valor_ganho": 99782.0,
-            "valor_perdido": 129366.0,
+            "valor_perdido": 124136.0,
             "taxa_conversao_pct": 3.8
           },
           {
@@ -2057,8 +2051,8 @@
         "motivos_perda": [
           {
             "motivo": "Não tem interesse",
-            "qtd": 1785,
-            "valor": 489416.0
+            "qtd": 1784,
+            "valor": 484186.0
           },
           {
             "motivo": "Não responde - antes proposta",
@@ -2131,20 +2125,20 @@
             "valor": 440.0
           }
         ],
-        "total_leads": 2662,
+        "total_leads": 2661,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 2662,
+          "total_leads": 2661,
           "taxa_conversao_pct": 7.3,
           "total_ganho": 208,
-          "total_perdido": 2384,
+          "total_perdido": 2383,
           "valor_ganho": 347421.0,
-          "valor_perdido": 560082.0,
+          "valor_perdido": 554852.0,
           "leads_em_aberto": {
             "quantidade": 70,
             "valor": 214073.0,
             "pct_quantidade_sobre_total": 2.6,
-            "pct_valor_sobre_total": 19.1
+            "pct_valor_sobre_total": 19.2
           }
         },
         "por_etapa": [
@@ -2193,8 +2187,8 @@
           {
             "funil": "Funil Joice",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 902,
-            "valor": 129366.0
+            "quantidade": 901,
+            "valor": 124136.0
           },
           {
             "funil": "Funil Joice",
@@ -2255,9 +2249,9 @@
           {
             "produto": "Sem produto informado",
             "ganhas": 207,
-            "perdidas": 2353,
+            "perdidas": 2352,
             "valor_ganho": 345471.0,
-            "valor_perdido": 560082.0,
+            "valor_perdido": 554852.0,
             "taxa_conversao_pct": 8.1
           },
           {
@@ -2316,7 +2310,7 @@
           {
             "funil": "Funil Eduardo",
             "ganhas": 117,
-            "perdidas": 1049,
+            "perdidas": 1048,
             "em_aberto": 45,
             "valor_ganho": 152501.0,
             "valor_perdido": 73232.0,
@@ -2358,7 +2352,7 @@
           },
           {
             "motivo": "Lead Duplicado",
-            "qtd": 623,
+            "qtd": 622,
             "valor": 0.0
           },
           {
@@ -2422,13 +2416,13 @@
             "valor": 0.0
           }
         ],
-        "total_leads": 2947,
+        "total_leads": 2946,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 2947,
+          "total_leads": 2946,
           "taxa_conversao_pct": 8.7,
           "total_ganho": 256,
-          "total_perdido": 2603,
+          "total_perdido": 2602,
           "valor_ganho": 371238.0,
           "valor_perdido": 278770.0,
           "leads_em_aberto": {
@@ -2472,7 +2466,7 @@
           {
             "funil": "Funil Eduardo",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 1049,
+            "quantidade": 1048,
             "valor": 73232.0
           },
           {
@@ -2566,7 +2560,7 @@
           {
             "produto": "copo_personalizado",
             "ganhas": 2,
-            "perdidas": 943,
+            "perdidas": 942,
             "valor_ganho": 761.0,
             "valor_perdido": 11214.0,
             "taxa_conversao_pct": 0.2
@@ -2630,7 +2624,7 @@
             "funil": "Funil Rubs",
             "ganhas": 63,
             "perdidas": 309,
-            "em_aberto": 32,
+            "em_aberto": 31,
             "valor_ganho": 102531.0,
             "valor_perdido": 0.0,
             "taxa_conversao_pct": 16.9
@@ -2672,19 +2666,19 @@
             "valor": 516.0
           }
         ],
-        "total_leads": 1375,
+        "total_leads": 1374,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 1375,
+          "total_leads": 1374,
           "taxa_conversao_pct": 17.9,
           "total_ganho": 238,
           "total_perdido": 1056,
           "valor_ganho": 401349.0,
           "valor_perdido": 2096.0,
           "leads_em_aberto": {
-            "quantidade": 81,
+            "quantidade": 80,
             "valor": 64919.0,
-            "pct_quantidade_sobre_total": 5.9,
+            "pct_quantidade_sobre_total": 5.8,
             "pct_valor_sobre_total": 13.9
           }
         },
@@ -2776,7 +2770,7 @@
           {
             "funil": "Funil Rubs",
             "etapa": "QUALIFICAÇÃO",
-            "quantidade": 5,
+            "quantidade": 4,
             "valor": 0.0
           },
           {
@@ -3268,7 +3262,7 @@
           },
           {
             "funil": "Funil Eduardo",
-            "etapa": "PROPOSTA ENVIADA",
+            "etapa": "ACOMPANHAMENTO",
             "quantidade": 1,
             "valor": 2880.0
           },
@@ -3390,8 +3384,8 @@
           {
             "funil": "Funil Eduardo",
             "ganhas": 63,
-            "perdidas": 458,
-            "em_aberto": 18,
+            "perdidas": 457,
+            "em_aberto": 17,
             "valor_ganho": 95405.0,
             "valor_perdido": 29163.0,
             "taxa_conversao_pct": 12.1
@@ -3409,7 +3403,7 @@
         "motivos_perda": [
           {
             "motivo": "Não tem interesse",
-            "qtd": 716,
+            "qtd": 715,
             "valor": 29163.0
           },
           {
@@ -3473,20 +3467,20 @@
             "valor": 0.0
           }
         ],
-        "total_leads": 1082,
+        "total_leads": 1080,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 1082,
+          "total_leads": 1080,
           "taxa_conversao_pct": 11.9,
           "total_ganho": 132,
-          "total_perdido": 893,
+          "total_perdido": 892,
           "valor_ganho": 235778.0,
           "valor_perdido": 49913.0,
           "leads_em_aberto": {
-            "quantidade": 57,
-            "valor": 56402.0,
-            "pct_quantidade_sobre_total": 5.3,
-            "pct_valor_sobre_total": 16.5
+            "quantidade": 56,
+            "valor": 53372.0,
+            "pct_quantidade_sobre_total": 5.2,
+            "pct_valor_sobre_total": 15.7
           }
         },
         "por_etapa": [
@@ -3518,12 +3512,12 @@
             "funil": "Funil Eduardo",
             "etapa": "ACOMPANHAMENTO",
             "quantidade": 2,
-            "valor": 32030.0
+            "valor": 32380.0
           },
           {
             "funil": "Funil Eduardo",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 458,
+            "quantidade": 457,
             "valor": 29163.0
           },
           {
@@ -3535,7 +3529,7 @@
           {
             "funil": "Funil Eduardo",
             "etapa": "QUALIFICAÇÃO",
-            "quantidade": 6,
+            "quantidade": 5,
             "valor": 1040.0
           },
           {
@@ -3552,15 +3546,15 @@
           },
           {
             "funil": "Funil Rubs",
-            "etapa": "ACOMPANHAMENTO",
-            "quantidade": 26,
-            "valor": 5711.0
-          },
-          {
-            "funil": "Funil Rubs",
             "etapa": "CLIENTES RECORRENTES",
             "quantidade": 6,
             "valor": 3601.0
+          },
+          {
+            "funil": "Funil Rubs",
+            "etapa": "ACOMPANHAMENTO",
+            "quantidade": 26,
+            "valor": 2331.0
           },
           {
             "funil": "Funil Rubs",
@@ -3573,7 +3567,7 @@
           {
             "produto": "Sem produto informado",
             "ganhas": 130,
-            "perdidas": 428,
+            "perdidas": 427,
             "valor_ganho": 232908.0,
             "valor_perdido": 30490.0,
             "taxa_conversao_pct": 23.3
@@ -3657,32 +3651,32 @@
           },
           {
             "funil": "Funil Eduardo",
-            "ganhas": 39,
-            "perdidas": 158,
-            "em_aberto": 212,
-            "valor_ganho": 97367.0,
+            "ganhas": 40,
+            "perdidas": 161,
+            "em_aberto": 223,
+            "valor_ganho": 98260.0,
             "valor_perdido": 93520.0,
-            "taxa_conversao_pct": 19.8
+            "taxa_conversao_pct": 19.9
           },
           {
             "funil": "Funil Rubs",
-            "ganhas": 19,
-            "perdidas": 169,
-            "em_aberto": 200,
-            "valor_ganho": 36008.0,
+            "ganhas": 20,
+            "perdidas": 173,
+            "em_aberto": 211,
+            "valor_ganho": 37448.0,
             "valor_perdido": 2710.0,
-            "taxa_conversao_pct": 10.1
+            "taxa_conversao_pct": 10.4
           }
         ],
         "motivos_perda": [
           {
             "motivo": "Não tem interesse",
-            "qtd": 299,
+            "qtd": 304,
             "valor": 93520.0
           },
           {
             "motivo": "O produto não é a necessidade",
-            "qtd": 13,
+            "qtd": 15,
             "valor": 0.0
           },
           {
@@ -3716,20 +3710,20 @@
             "valor": 2710.0
           }
         ],
-        "total_leads": 806,
+        "total_leads": 837,
         "total_pipelines": 5,
         "resumo": {
-          "total_leads": 806,
-          "taxa_conversao_pct": 15.1,
-          "total_ganho": 66,
-          "total_perdido": 328,
-          "valor_ganho": 169670.0,
+          "total_leads": 837,
+          "taxa_conversao_pct": 15.2,
+          "total_ganho": 68,
+          "total_perdido": 335,
+          "valor_ganho": 172003.0,
           "valor_perdido": 96230.0,
           "leads_em_aberto": {
-            "quantidade": 412,
-            "valor": 23790.0,
-            "pct_quantidade_sobre_total": 51.1,
-            "pct_valor_sobre_total": 8.2
+            "quantidade": 434,
+            "valor": 26080.0,
+            "pct_quantidade_sobre_total": 51.9,
+            "pct_valor_sobre_total": 8.9
           }
         },
         "por_etapa": [
@@ -3748,20 +3742,20 @@
           {
             "funil": "Funil Eduardo",
             "etapa": "VENDA GANHA",
-            "quantidade": 39,
-            "valor": 97367.0
+            "quantidade": 40,
+            "valor": 98260.0
           },
           {
             "funil": "Funil Eduardo",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 158,
+            "quantidade": 161,
             "valor": 93520.0
           },
           {
             "funil": "Funil Eduardo",
             "etapa": "ACOMPANHAMENTO",
-            "quantidade": 4,
-            "valor": 3930.0
+            "quantidade": 6,
+            "valor": 5610.0
           },
           {
             "funil": "Funil Eduardo",
@@ -3772,66 +3766,60 @@
           {
             "funil": "Funil Eduardo",
             "etapa": "QUALIFICAÇÃO",
-            "quantidade": 195,
+            "quantidade": 213,
             "valor": 2000.0
           },
           {
             "funil": "Funil Eduardo",
             "etapa": "GERAÇÃO DE PEDIDO",
-            "quantidade": 2,
-            "valor": 1900.0
-          },
-          {
-            "funil": "Funil Eduardo",
-            "etapa": "SEM ATENDIMENTO",
-            "quantidade": 8,
-            "valor": 0.0
+            "quantidade": 1,
+            "valor": 940.0
           },
           {
             "funil": "Funil Rubs",
             "etapa": "VENDA GANHA",
-            "quantidade": 19,
-            "valor": 36008.0
-          },
-          {
-            "funil": "Funil Rubs",
-            "etapa": "ACOMPANHAMENTO",
-            "quantidade": 14,
-            "valor": 6390.0
+            "quantidade": 20,
+            "valor": 37448.0
           },
           {
             "funil": "Funil Rubs",
             "etapa": "CLIENTES RECORRENTES",
             "quantidade": 11,
-            "valor": 5440.0
+            "valor": 7140.0
+          },
+          {
+            "funil": "Funil Rubs",
+            "etapa": "ACOMPANHAMENTO",
+            "quantidade": 15,
+            "valor": 6390.0
           },
           {
             "funil": "Funil Rubs",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 169,
+            "quantidade": 173,
             "valor": 2710.0
           },
           {
             "funil": "Funil Rubs",
-            "etapa": "QUALIFICAÇÃO",
-            "quantidade": 171,
-            "valor": 1570.0
+            "etapa": "GERAÇÃO DE PEDIDO",
+            "quantidade": 1,
+            "valor": 1440.0
           },
           {
             "funil": "Funil Rubs",
-            "etapa": "SEM ATENDIMENTO",
-            "quantidade": 4,
+            "etapa": "QUALIFICAÇÃO",
+            "quantidade": 184,
             "valor": 0.0
           }
         ],
         "por_produto": [
           {
             "produto": "Sem produto informado",
-            "ganhas": 64,
-            "perdidas": 119,
-            "valor_ganho": 166194.0,
+            "ganhas": 66,
+            "perdidas": 125,
+            "valor_ganho": 168527.0,
             "valor_perdido": 96230.0,
-            "taxa_conversao_pct": 35.0
+            "taxa_conversao_pct": 34.6
           },
           {
             "produto": "pote_personalizado_",
@@ -3860,7 +3848,7 @@
           {
             "produto": "copo_personalizado",
             "ganhas": 0,
-            "perdidas": 67,
+            "perdidas": 68,
             "valor_ganho": 0.0,
             "valor_perdido": 0.0,
             "taxa_conversao_pct": 0.0
@@ -3918,21 +3906,21 @@
     },
     "leads_novos_mes_atual": {
       "mes": "2026-12",
-      "quantidade": 457,
-      "valor": 43107.0,
-      "pct_quantidade_sobre_total": 1.8,
+      "quantidade": 485,
+      "valor": 46290.0,
+      "pct_quantidade_sobre_total": 1.9,
       "pct_valor_sobre_total": 0.3,
-      "ganhas": 14,
-      "perdidas": 31,
-      "em_aberto": 412,
-      "taxa_conversao_pct": 23.1
+      "ganhas": 15,
+      "perdidas": 36,
+      "em_aberto": 434,
+      "taxa_conversao_pct": 22.2
     }
   },
   "auditoria_cliente_novo": {
     "status": "ok",
     "ano_calculo": "2026",
     "meta_individual_mensal": 166666.67,
-    "registros_sem_cnpj_nao_auditados": 3814,
+    "registros_sem_cnpj_nao_auditados": 3816,
     "nota": "Ordens de Servico normalmente nao tem CNPJ do cliente na API do OMIE - essas entram no faturamento total mas ficam de fora da classificacao novo/recorrente (aparecem como 'nao_auditado' nas metas).",
     "casos_tomada_cliente": [
       {
@@ -4526,6 +4514,14 @@
         "vendedor_atual": "Rubs",
         "data_primeira_venda": "03/02/2025",
         "data_mudanca": "11/12/2026"
+      },
+      {
+        "cnpj_cliente": "41.309.970/0001-50",
+        "razao_social_cliente": "RESTAURANTE TUDO DE BAO LTDA",
+        "vendedor_original": "Joice",
+        "vendedor_atual": "Eduardo Santiago",
+        "data_primeira_venda": "23/04/2026",
+        "data_mudanca": "16/12/2026"
       }
     ]
   },
@@ -6091,19 +6087,19 @@
     {
       "mes": "2026-12",
       "meta_canal": 500000.0,
-      "realizado_canal": 144910.56,
-      "atingimento_pct": 29.0,
+      "realizado_canal": 150540.56,
+      "atingimento_pct": 30.1,
       "realizado_novos": 28173.77,
-      "realizado_recorrentes": 85736.79,
+      "realizado_recorrentes": 91366.79,
       "realizado_nao_auditado": 31000.0,
-      "mix_novos_pct": 19.4,
+      "mix_novos_pct": 18.7,
       "meta_novos": 125000.0,
       "meta_recorrentes": 375000.0,
       "atingimento_novos_pct": 22.5,
-      "atingimento_recorrentes_pct": 22.9,
-      "valor_frete": 10033.53,
-      "faturamento_bruto": 154944.09,
-      "pct_frete_sobre_faturamento": 6.5
+      "atingimento_recorrentes_pct": 24.4,
+      "valor_frete": 10686.55,
+      "faturamento_bruto": 161227.11,
+      "pct_frete_sobre_faturamento": 6.6
     }
   ],
   "canal_empresa": [
@@ -6229,12 +6225,12 @@
     },
     {
       "mes": "2026-12",
-      "realizado_online": 144910.56,
-      "realizado_offline": 306647.51,
-      "realizado_total": 451558.07,
+      "realizado_online": 150540.56,
+      "realizado_offline": 322433.51,
+      "realizado_total": 472974.07,
       "por_empresa": {
-        "ecommerce": 167524.71,
-        "centroeste": 279640.95,
+        "ecommerce": 173154.71,
+        "centroeste": 295426.95,
         "canudos": 4392.41
       }
     }
@@ -6243,10 +6239,10 @@
     "carteira_tamanho": 3815,
     "clientes_avaliados": 1560,
     "clientes_sem_historico_suficiente": 2255,
-    "qtd_clientes_em_risco": 840,
-    "valor_total_em_risco": 5916171.64,
-    "comissao_projetada": 59161.72,
-    "taxa_reativacao_pct": 54.0,
+    "qtd_clientes_em_risco": 839,
+    "valor_total_em_risco": 5906399.69,
+    "comissao_projetada": 59064.0,
+    "taxa_reativacao_pct": 54.1,
     "clientes_a_reativar": [
       {
         "cnpj_cliente": "39.973.388/0002-23",
@@ -7272,8 +7268,8 @@
     },
     {
       "mes": "2026-12",
-      "faturamento_canal": 144910.56,
-      "gratificacao": 289.82
+      "faturamento_canal": 150540.56,
+      "gratificacao": 301.08
     }
   ],
   "gratificacao_detalhe": [
@@ -27354,6 +27350,34 @@
       "faturamento_real": 5182.9
     },
     {
+      "mes": "2026-12",
+      "data_emissao": "16/12/2026",
+      "empresa": "ecommerce",
+      "numero_nf": "00012111",
+      "pedido": null,
+      "tipo_documento": "nfe_venda",
+      "vendedor": "Eduardo Santiago",
+      "razao_social_cliente": "VINICIUS DE SOUSA LOPES",
+      "cnpj_cliente": "068.858.601-58",
+      "valor_total_nf": 680.0,
+      "valor_frete": 0.0,
+      "faturamento_real": 680.0
+    },
+    {
+      "mes": "2026-12",
+      "data_emissao": "16/12/2026",
+      "empresa": "ecommerce",
+      "numero_nf": "00012112",
+      "pedido": null,
+      "tipo_documento": "nfe_venda",
+      "vendedor": "Eduardo Santiago",
+      "razao_social_cliente": "RESTAURANTE TUDO DE BAO LTDA",
+      "cnpj_cliente": "41.309.970/0001-50",
+      "valor_total_nf": 5603.02,
+      "valor_frete": 653.02,
+      "faturamento_real": 4950.0
+    },
+    {
       "mes": "2026-03",
       "data_emissao": "17/03/2026",
       "empresa": "ecommerce",
@@ -44639,8 +44663,8 @@
           "nota_fiscal": ""
         }
       ],
-      "planilha_comissao_atualizada_em_utc": "2026-12-16T00:57:30.146711Z",
-      "planilha_frete_atualizada_em_utc": "2026-12-16T00:57:30.147711Z"
+      "planilha_comissao_atualizada_em_utc": "2026-12-16T15:51:59.457030Z",
+      "planilha_frete_atualizada_em_utc": "2026-12-16T15:51:59.458030Z"
     },
     "detalhe": []
   }
