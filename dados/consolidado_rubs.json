@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-31T13:21:28.397189Z",
+  "gerado_em_utc": "2027-01-01T13:54:01.443482Z",
   "metas": [
     {
       "mes": "2026-01",
@@ -211,8 +211,8 @@
       {
         "funil": "Funil Rubs",
         "ganhas": 625,
-        "perdidas": 8286,
-        "em_aberto": 929,
+        "perdidas": 8295,
+        "em_aberto": 920,
         "valor_ganho": 836347.0,
         "valor_perdido": 1224245.0,
         "taxa_conversao_pct": 7.0
@@ -241,7 +241,7 @@
       },
       {
         "motivo": "Não responde - antes proposta",
-        "qtd": 65,
+        "qtd": 74,
         "valor": 0.0
       },
       {
@@ -301,13 +301,13 @@
       "total_leads": 9840,
       "taxa_conversao_pct": 7.0,
       "total_ganho": 625,
-      "total_perdido": 8286,
+      "total_perdido": 8295,
       "valor_ganho": 836347.0,
       "valor_perdido": 1224245.0,
       "leads_em_aberto": {
-        "quantidade": 929,
+        "quantidade": 920,
         "valor": 179680.0,
-        "pct_quantidade_sobre_total": 9.4,
+        "pct_quantidade_sobre_total": 9.3,
         "pct_valor_sobre_total": 8.0
       }
     },
@@ -315,7 +315,7 @@
       {
         "funil": "Funil Rubs",
         "etapa": "VENDA PERDIDA",
-        "quantidade": 8286,
+        "quantidade": 8295,
         "valor": 1224245.0
       },
       {
@@ -345,7 +345,7 @@
       {
         "funil": "Funil Rubs",
         "etapa": "QUALIFICAÇÃO",
-        "quantidade": 539,
+        "quantidade": 530,
         "valor": 560.0
       },
       {
@@ -365,7 +365,7 @@
       {
         "produto": "Sem produto informado",
         "ganhas": 611,
-        "perdidas": 6548,
+        "perdidas": 6557,
         "valor_ganho": 819188.0,
         "valor_perdido": 1189866.0,
         "taxa_conversao_pct": 8.5
@@ -2053,11 +2053,11 @@
           {
             "funil": "Funil Rubs",
             "ganhas": 31,
-            "perdidas": 258,
-            "em_aberto": 540,
+            "perdidas": 261,
+            "em_aberto": 531,
             "valor_ganho": 60182.0,
             "valor_perdido": 3569.0,
-            "taxa_conversao_pct": 10.7
+            "taxa_conversao_pct": 10.6
           }
         ],
         "motivos_perda": [
@@ -2068,7 +2068,7 @@
           },
           {
             "motivo": "Não responde - antes proposta",
-            "qtd": 47,
+            "qtd": 50,
             "valor": 0.0
           },
           {
@@ -2107,19 +2107,19 @@
             "valor": 0.0
           }
         ],
-        "total_leads": 829,
+        "total_leads": 823,
         "total_pipelines": 1,
         "resumo": {
-          "total_leads": 829,
-          "taxa_conversao_pct": 10.7,
+          "total_leads": 823,
+          "taxa_conversao_pct": 10.6,
           "total_ganho": 31,
-          "total_perdido": 258,
+          "total_perdido": 261,
           "valor_ganho": 60182.0,
           "valor_perdido": 3569.0,
           "leads_em_aberto": {
-            "quantidade": 540,
+            "quantidade": 531,
             "valor": 64323.0,
-            "pct_quantidade_sobre_total": 65.1,
+            "pct_quantidade_sobre_total": 64.5,
             "pct_valor_sobre_total": 50.2
           }
         },
@@ -2145,13 +2145,13 @@
           {
             "funil": "Funil Rubs",
             "etapa": "VENDA PERDIDA",
-            "quantidade": 258,
+            "quantidade": 261,
             "valor": 3569.0
           },
           {
             "funil": "Funil Rubs",
             "etapa": "QUALIFICAÇÃO",
-            "quantidade": 491,
+            "quantidade": 482,
             "valor": 560.0
           },
           {
@@ -2171,10 +2171,10 @@
           {
             "produto": "Sem produto informado",
             "ganhas": 31,
-            "perdidas": 138,
+            "perdidas": 141,
             "valor_ganho": 60182.0,
             "valor_perdido": 3569.0,
-            "taxa_conversao_pct": 18.3
+            "taxa_conversao_pct": 18.0
           },
           {
             "produto": "pote",
@@ -2257,18 +2257,72 @@
             "taxa_conversao_pct": 0.0
           }
         ]
+      },
+      "2027-01": {
+        "por_funil": [
+          {
+            "funil": "Funil Rubs",
+            "ganhas": 0,
+            "perdidas": 6,
+            "em_aberto": 0,
+            "valor_ganho": 0.0,
+            "valor_perdido": 0.0,
+            "taxa_conversao_pct": 0.0
+          }
+        ],
+        "motivos_perda": [
+          {
+            "motivo": "Não responde - antes proposta",
+            "qtd": 6,
+            "valor": 0.0
+          }
+        ],
+        "total_leads": 6,
+        "total_pipelines": 1,
+        "resumo": {
+          "total_leads": 6,
+          "taxa_conversao_pct": 0.0,
+          "total_ganho": 0,
+          "total_perdido": 6,
+          "valor_ganho": 0.0,
+          "valor_perdido": 0.0,
+          "leads_em_aberto": {
+            "quantidade": 0,
+            "valor": 0,
+            "pct_quantidade_sobre_total": 0.0,
+            "pct_valor_sobre_total": null
+          }
+        },
+        "por_etapa": [
+          {
+            "funil": "Funil Rubs",
+            "etapa": "VENDA PERDIDA",
+            "quantidade": 6,
+            "valor": 0.0
+          }
+        ],
+        "por_produto": [
+          {
+            "produto": "Sem produto informado",
+            "ganhas": 0,
+            "perdidas": 6,
+            "valor_ganho": 0.0,
+            "valor_perdido": 0.0,
+            "taxa_conversao_pct": 0.0
+          }
+        ]
       }
     },
     "leads_novos_mes_atual": {
-      "mes": "2026-12",
-      "quantidade": 649,
-      "valor": 92260.0,
-      "pct_quantidade_sobre_total": 6.6,
-      "pct_valor_sobre_total": 4.1,
-      "ganhas": 13,
-      "perdidas": 96,
-      "em_aberto": 540,
-      "taxa_conversao_pct": 11.9
+      "mes": "2027-01",
+      "quantidade": 0,
+      "valor": 0,
+      "pct_quantidade_sobre_total": 0.0,
+      "pct_valor_sobre_total": 0.0,
+      "ganhas": 0,
+      "perdidas": 0,
+      "em_aberto": 0,
+      "taxa_conversao_pct": null
     }
   },
   "auditoria_cliente_novo": {
@@ -3478,9 +3532,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 810.5,
         "ultima_compra": "10/04/2026",
-        "dias_desde_ultima_compra": 265,
+        "dias_desde_ultima_compra": 266,
         "intervalo_medio_dias": 1.0,
-        "score_risco": 265.0,
+        "score_risco": 266.0,
         "em_risco": true
       },
       {
@@ -3490,9 +3544,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1577.0,
         "ultima_compra": "28/04/2026",
-        "dias_desde_ultima_compra": 247,
+        "dias_desde_ultima_compra": 248,
         "intervalo_medio_dias": 1.0,
-        "score_risco": 247.0,
+        "score_risco": 248.0,
         "em_risco": true
       },
       {
@@ -3502,9 +3556,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 1892.12,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 2.5,
-        "score_risco": 76.4,
+        "score_risco": 76.8,
         "em_risco": true
       },
       {
@@ -3514,9 +3568,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 4366.07,
         "ultima_compra": "03/12/2025",
-        "dias_desde_ultima_compra": 393,
+        "dias_desde_ultima_compra": 394,
         "intervalo_medio_dias": 19.0,
-        "score_risco": 20.68,
+        "score_risco": 20.74,
         "em_risco": true
       },
       {
@@ -3526,9 +3580,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 828.56,
         "ultima_compra": "14/05/2026",
-        "dias_desde_ultima_compra": 231,
+        "dias_desde_ultima_compra": 232,
         "intervalo_medio_dias": 21.0,
-        "score_risco": 11.0,
+        "score_risco": 11.05,
         "em_risco": true
       },
       {
@@ -3538,9 +3592,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 4936.0,
         "ultima_compra": "20/02/2026",
-        "dias_desde_ultima_compra": 314,
+        "dias_desde_ultima_compra": 315,
         "intervalo_medio_dias": 30.0,
-        "score_risco": 10.47,
+        "score_risco": 10.5,
         "em_risco": true
       },
       {
@@ -3550,9 +3604,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1443.0,
         "ultima_compra": "04/11/2025",
-        "dias_desde_ultima_compra": 422,
+        "dias_desde_ultima_compra": 423,
         "intervalo_medio_dias": 42.0,
-        "score_risco": 10.05,
+        "score_risco": 10.07,
         "em_risco": true
       },
       {
@@ -3562,9 +3616,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1556.5,
         "ultima_compra": "29/05/2026",
-        "dias_desde_ultima_compra": 216,
+        "dias_desde_ultima_compra": 217,
         "intervalo_medio_dias": 31.0,
-        "score_risco": 6.97,
+        "score_risco": 7.0,
         "em_risco": true
       },
       {
@@ -3574,9 +3628,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2730.0,
         "ultima_compra": "04/03/2026",
-        "dias_desde_ultima_compra": 302,
+        "dias_desde_ultima_compra": 303,
         "intervalo_medio_dias": 48.0,
-        "score_risco": 6.29,
+        "score_risco": 6.31,
         "em_risco": true
       },
       {
@@ -3586,9 +3640,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1472.0,
         "ultima_compra": "22/07/2026",
-        "dias_desde_ultima_compra": 162,
+        "dias_desde_ultima_compra": 163,
         "intervalo_medio_dias": 26.0,
-        "score_risco": 6.23,
+        "score_risco": 6.27,
         "em_risco": true
       },
       {
@@ -3598,9 +3652,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 8273.72,
         "ultima_compra": "18/02/2026",
-        "dias_desde_ultima_compra": 316,
+        "dias_desde_ultima_compra": 317,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 5.64,
+        "score_risco": 5.66,
         "em_risco": true
       },
       {
@@ -3610,9 +3664,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 6184.0,
         "ultima_compra": "07/05/2026",
-        "dias_desde_ultima_compra": 238,
+        "dias_desde_ultima_compra": 239,
         "intervalo_medio_dias": 45.0,
-        "score_risco": 5.29,
+        "score_risco": 5.31,
         "em_risco": true
       },
       {
@@ -3622,9 +3676,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2535.0,
         "ultima_compra": "28/04/2026",
-        "dias_desde_ultima_compra": 247,
+        "dias_desde_ultima_compra": 248,
         "intervalo_medio_dias": 48.0,
-        "score_risco": 5.15,
+        "score_risco": 5.17,
         "em_risco": true
       },
       {
@@ -3634,9 +3688,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 13049.0,
         "ultima_compra": "17/04/2026",
-        "dias_desde_ultima_compra": 258,
+        "dias_desde_ultima_compra": 259,
         "intervalo_medio_dias": 51.3,
-        "score_risco": 5.03,
+        "score_risco": 5.05,
         "em_risco": true
       },
       {
@@ -3646,9 +3700,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 901.2,
         "ultima_compra": "20/11/2025",
-        "dias_desde_ultima_compra": 406,
+        "dias_desde_ultima_compra": 407,
         "intervalo_medio_dias": 84.0,
-        "score_risco": 4.83,
+        "score_risco": 4.85,
         "em_risco": true
       },
       {
@@ -3658,9 +3712,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 3433.5,
         "ultima_compra": "22/06/2026",
-        "dias_desde_ultima_compra": 192,
+        "dias_desde_ultima_compra": 193,
         "intervalo_medio_dias": 42.0,
-        "score_risco": 4.57,
+        "score_risco": 4.6,
         "em_risco": true
       },
       {
@@ -3670,9 +3724,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 717.0,
         "ultima_compra": "20/03/2026",
-        "dias_desde_ultima_compra": 286,
+        "dias_desde_ultima_compra": 287,
         "intervalo_medio_dias": 66.0,
-        "score_risco": 4.33,
+        "score_risco": 4.35,
         "em_risco": true
       },
       {
@@ -3682,9 +3736,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2350.95,
         "ultima_compra": "18/03/2026",
-        "dias_desde_ultima_compra": 288,
+        "dias_desde_ultima_compra": 289,
         "intervalo_medio_dias": 69.0,
-        "score_risco": 4.17,
+        "score_risco": 4.19,
         "em_risco": true
       },
       {
@@ -3694,9 +3748,9 @@
         "qtd_compras_historico": 19,
         "valor_total_historico": 21680.0,
         "ultima_compra": "20/02/2026",
-        "dias_desde_ultima_compra": 314,
+        "dias_desde_ultima_compra": 315,
         "intervalo_medio_dias": 83.8,
-        "score_risco": 3.75,
+        "score_risco": 3.76,
         "em_risco": true
       },
       {
@@ -3706,9 +3760,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2298.0,
         "ultima_compra": "23/04/2026",
-        "dias_desde_ultima_compra": 252,
+        "dias_desde_ultima_compra": 253,
         "intervalo_medio_dias": 69.0,
-        "score_risco": 3.65,
+        "score_risco": 3.67,
         "em_risco": true
       },
       {
@@ -3718,9 +3772,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1169.32,
         "ultima_compra": "17/09/2026",
-        "dias_desde_ultima_compra": 105,
+        "dias_desde_ultima_compra": 106,
         "intervalo_medio_dias": 30.0,
-        "score_risco": 3.5,
+        "score_risco": 3.53,
         "em_risco": true
       },
       {
@@ -3730,9 +3784,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1114.0,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 3.41,
+        "score_risco": 3.43,
         "em_risco": true
       },
       {
@@ -3742,9 +3796,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 17033.0,
         "ultima_compra": "13/11/2025",
-        "dias_desde_ultima_compra": 413,
+        "dias_desde_ultima_compra": 414,
         "intervalo_medio_dias": 126.0,
-        "score_risco": 3.28,
+        "score_risco": 3.29,
         "em_risco": true
       },
       {
@@ -3754,21 +3808,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1983.0,
         "ultima_compra": "08/07/2026",
-        "dias_desde_ultima_compra": 176,
+        "dias_desde_ultima_compra": 177,
         "intervalo_medio_dias": 61.0,
-        "score_risco": 2.89,
-        "em_risco": true
-      },
-      {
-        "cnpj_cliente": "026.851.685-59",
-        "razao_social_cliente": "ROSANA COSTA SANTOS",
-        "vendedor": "Rubs",
-        "qtd_compras_historico": 4,
-        "valor_total_historico": 5049.1,
-        "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
-        "intervalo_medio_dias": 69.0,
-        "score_risco": 2.77,
+        "score_risco": 2.9,
         "em_risco": true
       },
       {
@@ -3778,9 +3820,21 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1243.64,
         "ultima_compra": "09/11/2026",
-        "dias_desde_ultima_compra": 52,
+        "dias_desde_ultima_compra": 53,
         "intervalo_medio_dias": 19.0,
-        "score_risco": 2.74,
+        "score_risco": 2.79,
+        "em_risco": true
+      },
+      {
+        "cnpj_cliente": "026.851.685-59",
+        "razao_social_cliente": "ROSANA COSTA SANTOS",
+        "vendedor": "Rubs",
+        "qtd_compras_historico": 4,
+        "valor_total_historico": 5049.1,
+        "ultima_compra": "23/06/2026",
+        "dias_desde_ultima_compra": 192,
+        "intervalo_medio_dias": 69.0,
+        "score_risco": 2.78,
         "em_risco": true
       },
       {
@@ -3790,7 +3844,7 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1796.95,
         "ultima_compra": "06/03/2026",
-        "dias_desde_ultima_compra": 300,
+        "dias_desde_ultima_compra": 301,
         "intervalo_medio_dias": 116.0,
         "score_risco": 2.59,
         "em_risco": true
@@ -3802,9 +3856,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 3043.5,
         "ultima_compra": "25/06/2026",
-        "dias_desde_ultima_compra": 189,
+        "dias_desde_ultima_compra": 190,
         "intervalo_medio_dias": 73.3,
-        "score_risco": 2.58,
+        "score_risco": 2.59,
         "em_risco": true
       },
       {
@@ -3814,9 +3868,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2460.0,
         "ultima_compra": "02/07/2026",
-        "dias_desde_ultima_compra": 182,
+        "dias_desde_ultima_compra": 183,
         "intervalo_medio_dias": 73.0,
-        "score_risco": 2.49,
+        "score_risco": 2.51,
         "em_risco": true
       },
       {
@@ -3826,9 +3880,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 2728.5,
         "ultima_compra": "07/01/2026",
-        "dias_desde_ultima_compra": 358,
+        "dias_desde_ultima_compra": 359,
         "intervalo_medio_dias": 146.5,
-        "score_risco": 2.44,
+        "score_risco": 2.45,
         "em_risco": true
       },
       {
@@ -3838,9 +3892,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2599.2,
         "ultima_compra": "18/09/2026",
-        "dias_desde_ultima_compra": 104,
+        "dias_desde_ultima_compra": 105,
         "intervalo_medio_dias": 43.0,
-        "score_risco": 2.42,
+        "score_risco": 2.44,
         "em_risco": true
       },
       {
@@ -3850,9 +3904,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1112.0,
         "ultima_compra": "19/02/2026",
-        "dias_desde_ultima_compra": 315,
+        "dias_desde_ultima_compra": 316,
         "intervalo_medio_dias": 135.0,
-        "score_risco": 2.33,
+        "score_risco": 2.34,
         "em_risco": true
       },
       {
@@ -3862,9 +3916,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 6160.0,
         "ultima_compra": "10/12/2025",
-        "dias_desde_ultima_compra": 386,
+        "dias_desde_ultima_compra": 387,
         "intervalo_medio_dias": 170.0,
-        "score_risco": 2.27,
+        "score_risco": 2.28,
         "em_risco": true
       },
       {
@@ -3874,9 +3928,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 3561.47,
         "ultima_compra": "13/08/2026",
-        "dias_desde_ultima_compra": 140,
+        "dias_desde_ultima_compra": 141,
         "intervalo_medio_dias": 64.0,
-        "score_risco": 2.19,
+        "score_risco": 2.2,
         "em_risco": true
       },
       {
@@ -3886,9 +3940,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 5082.5,
         "ultima_compra": "28/08/2026",
-        "dias_desde_ultima_compra": 125,
+        "dias_desde_ultima_compra": 126,
         "intervalo_medio_dias": 59.0,
-        "score_risco": 2.12,
+        "score_risco": 2.14,
         "em_risco": true
       },
       {
@@ -3898,9 +3952,9 @@
         "qtd_compras_historico": 5,
         "valor_total_historico": 7848.5,
         "ultima_compra": "13/07/2026",
-        "dias_desde_ultima_compra": 171,
+        "dias_desde_ultima_compra": 172,
         "intervalo_medio_dias": 83.5,
-        "score_risco": 2.05,
+        "score_risco": 2.06,
         "em_risco": true
       },
       {
@@ -3910,9 +3964,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1289.0,
         "ultima_compra": "08/04/2026",
-        "dias_desde_ultima_compra": 267,
+        "dias_desde_ultima_compra": 268,
         "intervalo_medio_dias": 132.0,
-        "score_risco": 2.02,
+        "score_risco": 2.03,
         "em_risco": true
       },
       {
@@ -3922,9 +3976,9 @@
         "qtd_compras_historico": 5,
         "valor_total_historico": 5214.79,
         "ultima_compra": "17/07/2026",
-        "dias_desde_ultima_compra": 167,
+        "dias_desde_ultima_compra": 168,
         "intervalo_medio_dias": 84.7,
-        "score_risco": 1.97,
+        "score_risco": 1.98,
         "em_risco": true
       },
       {
@@ -3934,9 +3988,9 @@
         "qtd_compras_historico": 6,
         "valor_total_historico": 21634.5,
         "ultima_compra": "06/03/2026",
-        "dias_desde_ultima_compra": 300,
+        "dias_desde_ultima_compra": 301,
         "intervalo_medio_dias": 154.4,
-        "score_risco": 1.94,
+        "score_risco": 1.95,
         "em_risco": true
       },
       {
@@ -3946,7 +4000,7 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 3765.38,
         "ultima_compra": "10/11/2025",
-        "dias_desde_ultima_compra": 416,
+        "dias_desde_ultima_compra": 417,
         "intervalo_medio_dias": 220.5,
         "score_risco": 1.89,
         "em_risco": true
@@ -3958,9 +4012,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 11578.0,
         "ultima_compra": "18/09/2026",
-        "dias_desde_ultima_compra": 104,
+        "dias_desde_ultima_compra": 105,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 1.86,
+        "score_risco": 1.88,
         "em_risco": true
       },
       {
@@ -3970,9 +4024,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 4502.0,
         "ultima_compra": "10/07/2026",
-        "dias_desde_ultima_compra": 174,
+        "dias_desde_ultima_compra": 175,
         "intervalo_medio_dias": 95.0,
-        "score_risco": 1.83,
+        "score_risco": 1.84,
         "em_risco": true
       },
       {
@@ -3982,9 +4036,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 8113.5,
         "ultima_compra": "24/07/2026",
-        "dias_desde_ultima_compra": 160,
+        "dias_desde_ultima_compra": 161,
         "intervalo_medio_dias": 91.7,
-        "score_risco": 1.75,
+        "score_risco": 1.76,
         "em_risco": true
       },
       {
@@ -3994,9 +4048,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 858.0,
         "ultima_compra": "31/10/2025",
-        "dias_desde_ultima_compra": 426,
+        "dias_desde_ultima_compra": 427,
         "intervalo_medio_dias": 246.0,
-        "score_risco": 1.73,
+        "score_risco": 1.74,
         "em_risco": true
       },
       {
@@ -4006,9 +4060,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 2613.0,
         "ultima_compra": "03/08/2026",
-        "dias_desde_ultima_compra": 150,
+        "dias_desde_ultima_compra": 151,
         "intervalo_medio_dias": 90.0,
-        "score_risco": 1.67,
+        "score_risco": 1.68,
         "em_risco": true
       },
       {
@@ -4018,7 +4072,7 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 3785.5,
         "ultima_compra": "16/06/2026",
-        "dias_desde_ultima_compra": 198,
+        "dias_desde_ultima_compra": 199,
         "intervalo_medio_dias": 121.0,
         "score_risco": 1.64,
         "em_risco": true
@@ -4030,9 +4084,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 1697.5,
         "ultima_compra": "13/11/2026",
-        "dias_desde_ultima_compra": 48,
+        "dias_desde_ultima_compra": 49,
         "intervalo_medio_dias": 31.0,
-        "score_risco": 1.55,
+        "score_risco": 1.58,
         "em_risco": true
       },
       {
@@ -4042,9 +4096,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 1528.5,
         "ultima_compra": "01/09/2026",
-        "dias_desde_ultima_compra": 121,
+        "dias_desde_ultima_compra": 122,
         "intervalo_medio_dias": 78.7,
-        "score_risco": 1.54,
+        "score_risco": 1.55,
         "em_risco": true
       },
       {
@@ -4054,7 +4108,7 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 3372.5,
         "ultima_compra": "22/12/2025",
-        "dias_desde_ultima_compra": 374,
+        "dias_desde_ultima_compra": 375,
         "intervalo_medio_dias": 245.0,
         "score_risco": 1.53,
         "em_risco": true
@@ -4066,7 +4120,7 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 857.9,
         "ultima_compra": "29/06/2026",
-        "dias_desde_ultima_compra": 185,
+        "dias_desde_ultima_compra": 186,
         "intervalo_medio_dias": 124.5,
         "score_risco": 1.49,
         "em_risco": true
@@ -4080,9 +4134,9 @@
         "qtd_compras_historico": 19,
         "valor_total_historico": 21680.0,
         "ultima_compra": "20/02/2026",
-        "dias_desde_ultima_compra": 314,
+        "dias_desde_ultima_compra": 315,
         "intervalo_medio_dias": 83.8,
-        "score_risco": 3.75,
+        "score_risco": 3.76,
         "em_risco": true
       },
       {
@@ -4092,9 +4146,9 @@
         "qtd_compras_historico": 6,
         "valor_total_historico": 21634.5,
         "ultima_compra": "06/03/2026",
-        "dias_desde_ultima_compra": 300,
+        "dias_desde_ultima_compra": 301,
         "intervalo_medio_dias": 154.4,
-        "score_risco": 1.94,
+        "score_risco": 1.95,
         "em_risco": true
       },
       {
@@ -4104,7 +4158,7 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 19577.5,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 153.3,
         "score_risco": 1.25,
         "em_risco": true
@@ -4116,9 +4170,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 17104.0,
         "ultima_compra": "17/08/2026",
-        "dias_desde_ultima_compra": 136,
+        "dias_desde_ultima_compra": 137,
         "intervalo_medio_dias": 93.5,
-        "score_risco": 1.45,
+        "score_risco": 1.47,
         "em_risco": true
       },
       {
@@ -4128,9 +4182,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 17033.0,
         "ultima_compra": "13/11/2025",
-        "dias_desde_ultima_compra": 413,
+        "dias_desde_ultima_compra": 414,
         "intervalo_medio_dias": 126.0,
-        "score_risco": 3.28,
+        "score_risco": 3.29,
         "em_risco": true
       },
       {
@@ -4140,9 +4194,9 @@
         "qtd_compras_historico": 12,
         "valor_total_historico": 13480.0,
         "ultima_compra": "13/10/2026",
-        "dias_desde_ultima_compra": 79,
+        "dias_desde_ultima_compra": 80,
         "intervalo_medio_dias": 78.1,
-        "score_risco": 1.01,
+        "score_risco": 1.02,
         "em_risco": true
       },
       {
@@ -4152,9 +4206,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 13049.0,
         "ultima_compra": "17/04/2026",
-        "dias_desde_ultima_compra": 258,
+        "dias_desde_ultima_compra": 259,
         "intervalo_medio_dias": 51.3,
-        "score_risco": 5.03,
+        "score_risco": 5.05,
         "em_risco": true
       },
       {
@@ -4164,9 +4218,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 11578.0,
         "ultima_compra": "18/09/2026",
-        "dias_desde_ultima_compra": 104,
+        "dias_desde_ultima_compra": 105,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 1.86,
+        "score_risco": 1.88,
         "em_risco": true
       },
       {
@@ -4176,9 +4230,9 @@
         "qtd_compras_historico": 6,
         "valor_total_historico": 10638.82,
         "ultima_compra": "28/07/2026",
-        "dias_desde_ultima_compra": 156,
+        "dias_desde_ultima_compra": 157,
         "intervalo_medio_dias": 112.2,
-        "score_risco": 1.39,
+        "score_risco": 1.4,
         "em_risco": true
       },
       {
@@ -4188,9 +4242,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 8273.72,
         "ultima_compra": "18/02/2026",
-        "dias_desde_ultima_compra": 316,
+        "dias_desde_ultima_compra": 317,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 5.64,
+        "score_risco": 5.66,
         "em_risco": true
       }
     ],
@@ -4202,9 +4256,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1577.0,
         "ultima_compra": "28/04/2026",
-        "dias_desde_ultima_compra": 247,
+        "dias_desde_ultima_compra": 248,
         "intervalo_medio_dias": 1.0,
-        "score_risco": 247.0,
+        "score_risco": 248.0,
         "em_risco": true
       },
       {
@@ -4214,9 +4268,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 810.5,
         "ultima_compra": "10/04/2026",
-        "dias_desde_ultima_compra": 265,
+        "dias_desde_ultima_compra": 266,
         "intervalo_medio_dias": 1.0,
-        "score_risco": 265.0,
+        "score_risco": 266.0,
         "em_risco": true
       },
       {
@@ -4226,9 +4280,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 1892.12,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 2.5,
-        "score_risco": 76.4,
+        "score_risco": 76.8,
         "em_risco": true
       },
       {
@@ -4238,9 +4292,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 13049.0,
         "ultima_compra": "17/04/2026",
-        "dias_desde_ultima_compra": 258,
+        "dias_desde_ultima_compra": 259,
         "intervalo_medio_dias": 51.3,
-        "score_risco": 5.03,
+        "score_risco": 5.05,
         "em_risco": true
       },
       {
@@ -4250,9 +4304,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 6184.0,
         "ultima_compra": "07/05/2026",
-        "dias_desde_ultima_compra": 238,
+        "dias_desde_ultima_compra": 239,
         "intervalo_medio_dias": 45.0,
-        "score_risco": 5.29,
+        "score_risco": 5.31,
         "em_risco": true
       },
       {
@@ -4262,9 +4316,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 17104.0,
         "ultima_compra": "17/08/2026",
-        "dias_desde_ultima_compra": 136,
+        "dias_desde_ultima_compra": 137,
         "intervalo_medio_dias": 93.5,
-        "score_risco": 1.45,
+        "score_risco": 1.47,
         "em_risco": true
       },
       {
@@ -4274,7 +4328,7 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 19577.5,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 153.3,
         "score_risco": 1.25,
         "em_risco": true
@@ -4286,9 +4340,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 11578.0,
         "ultima_compra": "18/09/2026",
-        "dias_desde_ultima_compra": 104,
+        "dias_desde_ultima_compra": 105,
         "intervalo_medio_dias": 56.0,
-        "score_risco": 1.86,
+        "score_risco": 1.88,
         "em_risco": true
       },
       {
@@ -4298,9 +4352,9 @@
         "qtd_compras_historico": 5,
         "valor_total_historico": 7848.5,
         "ultima_compra": "13/07/2026",
-        "dias_desde_ultima_compra": 171,
+        "dias_desde_ultima_compra": 172,
         "intervalo_medio_dias": 83.5,
-        "score_risco": 2.05,
+        "score_risco": 2.06,
         "em_risco": true
       },
       {
@@ -4310,9 +4364,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 3433.5,
         "ultima_compra": "22/06/2026",
-        "dias_desde_ultima_compra": 192,
+        "dias_desde_ultima_compra": 193,
         "intervalo_medio_dias": 42.0,
-        "score_risco": 4.57,
+        "score_risco": 4.6,
         "em_risco": true
       },
       {
@@ -4322,9 +4376,9 @@
         "qtd_compras_historico": 6,
         "valor_total_historico": 10638.82,
         "ultima_compra": "28/07/2026",
-        "dias_desde_ultima_compra": 156,
+        "dias_desde_ultima_compra": 157,
         "intervalo_medio_dias": 112.2,
-        "score_risco": 1.39,
+        "score_risco": 1.4,
         "em_risco": true
       },
       {
@@ -4334,9 +4388,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 8113.5,
         "ultima_compra": "24/07/2026",
-        "dias_desde_ultima_compra": 160,
+        "dias_desde_ultima_compra": 161,
         "intervalo_medio_dias": 91.7,
-        "score_risco": 1.75,
+        "score_risco": 1.76,
         "em_risco": true
       },
       {
@@ -4346,9 +4400,9 @@
         "qtd_compras_historico": 4,
         "valor_total_historico": 5049.1,
         "ultima_compra": "23/06/2026",
-        "dias_desde_ultima_compra": 191,
+        "dias_desde_ultima_compra": 192,
         "intervalo_medio_dias": 69.0,
-        "score_risco": 2.77,
+        "score_risco": 2.78,
         "em_risco": true
       },
       {
@@ -4358,9 +4412,9 @@
         "qtd_compras_historico": 12,
         "valor_total_historico": 13480.0,
         "ultima_compra": "13/10/2026",
-        "dias_desde_ultima_compra": 79,
+        "dias_desde_ultima_compra": 80,
         "intervalo_medio_dias": 78.1,
-        "score_risco": 1.01,
+        "score_risco": 1.02,
         "em_risco": true
       },
       {
@@ -4370,9 +4424,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 2535.0,
         "ultima_compra": "28/04/2026",
-        "dias_desde_ultima_compra": 247,
+        "dias_desde_ultima_compra": 248,
         "intervalo_medio_dias": 48.0,
-        "score_risco": 5.15,
+        "score_risco": 5.17,
         "em_risco": true
       },
       {
@@ -4382,9 +4436,9 @@
         "qtd_compras_historico": 3,
         "valor_total_historico": 7529.0,
         "ultima_compra": "19/08/2026",
-        "dias_desde_ultima_compra": 134,
+        "dias_desde_ultima_compra": 135,
         "intervalo_medio_dias": 90.5,
-        "score_risco": 1.48,
+        "score_risco": 1.49,
         "em_risco": true
       },
       {
@@ -4394,9 +4448,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1556.5,
         "ultima_compra": "29/05/2026",
-        "dias_desde_ultima_compra": 216,
+        "dias_desde_ultima_compra": 217,
         "intervalo_medio_dias": 31.0,
-        "score_risco": 6.97,
+        "score_risco": 7.0,
         "em_risco": true
       },
       {
@@ -4406,9 +4460,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 5082.5,
         "ultima_compra": "28/08/2026",
-        "dias_desde_ultima_compra": 125,
+        "dias_desde_ultima_compra": 126,
         "intervalo_medio_dias": 59.0,
-        "score_risco": 2.12,
+        "score_risco": 2.14,
         "em_risco": true
       },
       {
@@ -4418,9 +4472,9 @@
         "qtd_compras_historico": 5,
         "valor_total_historico": 5214.79,
         "ultima_compra": "17/07/2026",
-        "dias_desde_ultima_compra": 167,
+        "dias_desde_ultima_compra": 168,
         "intervalo_medio_dias": 84.7,
-        "score_risco": 1.97,
+        "score_risco": 1.98,
         "em_risco": true
       },
       {
@@ -4430,9 +4484,9 @@
         "qtd_compras_historico": 2,
         "valor_total_historico": 1472.0,
         "ultima_compra": "22/07/2026",
-        "dias_desde_ultima_compra": 162,
+        "dias_desde_ultima_compra": 163,
         "intervalo_medio_dias": 26.0,
-        "score_risco": 6.23,
+        "score_risco": 6.27,
         "em_risco": true
       }
     ]
@@ -42687,8 +42741,8 @@
           "nota_fiscal": ""
         }
       ],
-      "planilha_comissao_atualizada_em_utc": "2026-12-31T12:55:16.260213Z",
-      "planilha_frete_atualizada_em_utc": "2026-12-31T12:55:16.261213Z"
+      "planilha_comissao_atualizada_em_utc": "2027-01-01T13:28:01.976640Z",
+      "planilha_frete_atualizada_em_utc": "2027-01-01T13:28:01.977640Z"
     },
     "detalhe": [
       {
